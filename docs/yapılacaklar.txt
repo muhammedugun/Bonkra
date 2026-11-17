@@ -1,0 +1,8 @@
+-Oyuncu topa hızlıca vursa bile topun hızı değişmiyormuş gibi hissetiriyor. Bu düzeltilsin.
+-Yıldızlar daha çok skor vermeli.
+-GameMonetize sdk'sını oyuna ekle
+-Lidertablosu gibi şeyleri sdk'ya bağla
+-Geçiş reklamları ekle
+-Oyun mobilde test edilecek
+-Oyun mobilde hem potrait hemde landscape olarak oynanabilecek yani hem dikey hem yatay pozisyonda.
+-İngilizce Rusça dillerini ekle. Otomatik cihaz dili algılama özelliği ekle ve şöyle çalışsın: oyunu ilk kez oynayan bir için oyun cihaz diline bakarak otomatik olarak bu dillerden birini seçecek eğer ki oyuncunun cihazı bu 3 dilden biri değilse varsayılan olarak ingilizce seçilecek. Oyuncu dilerse manuel olarak ayarlardan dili değiştirebilecek.
