@@ -1,3 +1,0 @@
--GameMonetize sdk'sını oyuna ekle
--Oyun mobilde test edilecek
--Oyun mobilde hem potrait hemde landscape olarak oynanabilecek yani hem dikey hem yatay pozisyonda.
